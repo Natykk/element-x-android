@@ -9,17 +9,16 @@
 package io.element.android.compound.colors
 
 import io.element.android.compound.tokens.generated.SemanticColors
-import io.element.android.compound.tokens.generated.compoundColorsDark
-import io.element.android.compound.tokens.generated.compoundColorsLight
 
 data class SemanticColorsLightDark(
     val light: SemanticColors,
     val dark: SemanticColors,
 ) {
     companion object {
+        // Rebranded: Compound tokens tinted with the Cinny accent palette.
         val default = SemanticColorsLightDark(
-            light = compoundColorsLight,
-            dark = compoundColorsDark,
+            light = cinnyColorsLight,
+            dark = cinnyColorsDark,
         )
     }
 }

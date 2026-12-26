@@ -9,8 +9,10 @@
 package config
 
 object BuildTimeConfig {
-    const val APPLICATION_ID = "io.element.android.x"
-    const val APPLICATION_NAME = "Element X"
+    // Rebranded as Cinny: own application id so it installs alongside Element X,
+    // and Cinny as the launcher / in-app name.
+    const val APPLICATION_ID = "io.github.natykk.cinnyx"
+    const val APPLICATION_NAME = "Cinny"
     val METADATA_HOST_REVERSED: String? = null
     val OAUTH_CLIENT_URL_PATH: String? = "apps/android"
     val URL_WEBSITE: String? = null
@@ -29,12 +31,13 @@ object BuildTimeConfig {
     val SERVICES_SENTRY_DSN_RUST: String? = null
     val BUG_REPORT_URL: String? = null
     val BUG_REPORT_APP_NAME: String? = null
-    const val PUSH_CONFIG_INCLUDE_FIREBASE: Boolean = true
+    // UnifiedPush only: no Firebase / Google dependencies, like the F-Droid build.
+    const val PUSH_CONFIG_INCLUDE_FIREBASE: Boolean = false
     const val PUSH_CONFIG_INCLUDE_UNIFIED_PUSH: Boolean = true
     val PUSHER_APP_ID_RELEASE: String? = null
     val PUSHER_APP_ID_DEBUG: String? = null
     val PUSHER_APP_ID_NIGHTLY: String? = null
-    const val ELEMENT_LINKS_ENABLED: Boolean = true
+    const val ELEMENT_LINKS_ENABLED: Boolean = false
     const val ELEMENT_MOBILE_LINK_PATH: String = "/element/"
     const val MATRIX_SCHEME_LINKS_ENABLED: Boolean = false
 }
